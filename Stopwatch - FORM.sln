@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36616.10 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Stopwatch - FORM", "Stopwatch - FORM\Stopwatch - FORM.csproj", "{095F1819-3DAD-47FF-B5CA-B2B13B9253CA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{095F1819-3DAD-47FF-B5CA-B2B13B9253CA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{095F1819-3DAD-47FF-B5CA-B2B13B9253CA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{095F1819-3DAD-47FF-B5CA-B2B13B9253CA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{095F1819-3DAD-47FF-B5CA-B2B13B9253CA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {87308640-A00B-4FBE-A9B7-7E27AC5FEEDE}
+	EndGlobalSection
+EndGlobal
